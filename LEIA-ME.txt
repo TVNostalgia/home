@@ -1,0 +1,5 @@
+TVNOSTALGIA V6 — publique todos os arquivos no GitHub Pages (HTTPS).
+Controle: escaneie o QR ou abra controle.html e digite os seis dígitos. Confirme na TV. O código muda a cada cinco minutos enquanto não conectado. O QR some quando conectado e volta ao desconectar.
+Não exige servidor próprio, Node.js ou Actions. Usa PeerJS 1.5.5 via jsDelivr e serviço público de sinalização PeerJS. Internet e suporte WebRTC necessários. Algumas redes e Smart TVs podem impedir conexão. O PIN não substitui a confirmação na TV. Não testado em dois dispositivos reais.
+
+V7: setas, OK (Enter) e Voltar (Escape) no controle. Atualize os arquivos da TV e do celular e recarregue ambas as páginas.

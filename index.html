@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+   <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+        <meta name="referrer" content="strict-origin-when-cross-origin">
+        <meta name="theme-color" content="#000000">
+        <title>TVNOSTALGIA - A Sua Televisão das Antigas</title>
+        <script src="canais.js"></script>
+        <script src="script.js" data-bloco="1"></script>
+        <link rel="icon" type="image/x-icon" sizes="32x32" href="data:image/x-icon;base64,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">
+        <link rel="shortcut icon" type="image/x-icon" href="data:image/x-icon;base64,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">
+        <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+        <link rel="preconnect" href="https://web.archive.org/web/20261128204602/https://fonts.googleapis.com/">
+        <link rel="preconnect" href="https://web.archive.org/web/20261128204602/https://fonts.gstatic.com/" crossorigin>
+        <link href="https://web.archive.org/web/20261128204602cs_/https://fonts.googleapis.com/css2?family=VT323&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="is-loading">
+        
+        <div class="rain-layer" id="rainLayer" aria-hidden="true">
+            <canvas id="rainCanvas"></canvas>
+            <div class="rain-flash" id="rainFlash"></div>
+        </div>
+        <div class="rain-pop" id="rainPop" role="alertdialog" aria-live="assertive" hidden>
+            <svg class="rain-pop-ico" viewbox="0 0 48 48" aria-hidden="true">
+                <path d="M14 30h20a8 8 0 0 0 1-15.9A11 11 0 0 0 14.3 17 7 7 0 0 0 14 30z"/>
+                <path class="bolt" d="M25 27l-5 9h5l-3 8 9-11h-5l3-6z"/>
+            </svg>
+            <div class="rain-pop-text">
+                <b>Começou a chover!</b>
+                <span>Ajuste a antena para melhorar o sinal da sua TV.</span>
+            </div>
+            <button type="button" class="rain-pop-ok" id="rainPopOk">Entendi</button>
+        </div>
+        <div id="loadingScreen" aria-hidden="true">
+            <div class="loading-content">
+                <div class="loading-title">TVNOSTALGIA</div>
+                <div class="loading-subtitle">A SUA TV RETRÔ BRASILEIRA</div>
+                <div class="loading-text">
+                    Carregando<span style="opacity:0.55">...</span>
+                    <span class="loading-pct" id="loadingPct">0%</span>
+                </div>
+                <div class="loading-bar-bg">
+                    <div class="loading-bar" id="loadingBar"></div>
+                </div>
+            </div>
+        </div>
+        <script src="script.js" data-bloco="4"></script>
+        <div class="tv off" id="tv">
+            <div class="led" id="led"></div>
+            <div class="screen" id="screen">
+                <div class="video-wrap">
+                    <div id="player"></div>
+                </div>
+                <canvas class="ant-noise" id="antNoise" width="96" height="72"></canvas>
+                <canvas class="static-canvas" id="staticCanvas" width="160" height="120"></canvas>
+                <div class="osd osd-channel" id="osdChannel">CANAL 1</div>
+                <div class="osd osd-mode-info" id="osdModeInfo">CLÁSSICO</div>
+                <div class="osd osd-filter" id="osdFilter">FILTRO: LIGADO</div>
+                <div class="osd osd-mode" id="osdMode">MODO CLÁSSICO: LIGADO</div>
+                <div class="osd osd-volume" id="osdVolume">VOL</div>
+                <div class="osd osd-nosignal" id="osdNoSignal">SEM SINAL</div>
+                <div class="osd osd-video-title" id="osdVideoTitle" role="button" tabindex="0" aria-label="Abrir vídeo no YouTube"></div>
+                <div class="osd osd-mute" id="osdMute">
+                    <svg viewbox="0 0 28 24" class="osd-mute-icon osd-mute-icon-on" aria-hidden="true" style="display:none;">
+                        <path fill="currentColor" d="M3 10v4h4l5 5V5L7 10H3z"/>
+                        <path fill="none" stroke="#33ff33" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M16 13l3 3 6-7"/>
+                    </svg>
+                    <svg viewbox="0 0 24 24" class="osd-mute-icon osd-mute-icon-off" aria-hidden="true">
+                        <path fill="currentColor" d="M3 10v4h4l5 5V5L7 10H3z"/>
+                        <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M16 8l5 8M21 8l-5 8"/>
+                    </svg>
+                    <span class="osd-mute-text">MUTE</span>
+                </div>
+                <div class="osd osd-timer" id="osdTimer">TIMER: 30 MIN</div>
+                <div class="clock" id="clockDisplay">--:--</div>
+                <div class="booting" id="booting">CARREGANDO...</div>
+                <div class="screen-off" id="screenOff"></div>
+                <div class="crt-dot" id="crtDot"></div>
+                <div class="crt-warmup" id="crtWarmup"></div>
+                <div class="vhs-tracking" id="vhsTracking"></div>
+                <div class="menu-overlay" id="menuOverlay"></div>
+                <div class="pong-overlay" id="pongOverlay">
+                    <canvas id="pongCanvas" width="640" height="480"></canvas>
+                    <div class="pong-hint">↑↓ MOVER  ESPAÇO PAUSE  P ESC SAIR</div>
+                </div>
+                <div class="snake-overlay" id="snakeOverlay">
+                    <canvas id="snakeCanvas" width="640" height="480"></canvas>
+                    <div class="pong-hint">↑↓←→ MOVER  ESPAÇO PAUSE  J ESC SAIR</div>
+                </div>
+                <div class="enduro-overlay" id="enduroOverlay">
+                    <canvas id="enduroCanvas" width="640" height="480"></canvas>
+                    <div class="pong-hint">←→ DIREÇÃO  ESPAÇO PAUSE  X ESC SAIR</div>
+                    <button type="button" class="enduro-again" id="enduroAgain" hidden>JOGAR NOVAMENTE</button>
+                </div>
+                <div class="game-pause-overlay" id="gamePauseOverlay" aria-hidden="true">
+                    <div class="game-pause-title">PAUSE</div>
+                    <button class="game-pause-key" id="gamePauseKey" type="button" aria-label="Continuar (barra de espaço)">
+        ESPAÇO
+      </button>
+                    <div class="game-pause-sub">Aperte ESPAÇO ou clique acima para continuar</div>
+                </div>
+            </div>
+            <img class="tv-frame" id="tvFrame" alt="" draggable="false">
+            <div class="ant-rig" id="antRig" aria-label="Antenas da TV">
+                <div class="ant-arm" id="antArmL" data-side="L">
+                    <img class="ant-img" id="antRodL" alt="" draggable="false">
+                    <img class="ant-img ant-wool" id="antWoolL" alt="" draggable="false">
+                    <div class="ant-hit ant-hit-rod" data-side="L" title="Arraste para mexer na antena"></div>
+                    <div class="ant-hit ant-hit-wool" data-side="L" title="Bombril"></div>
+                </div>
+                <div class="ant-arm" id="antArmR" data-side="R">
+                    <img class="ant-img" id="antRodR" alt="" draggable="false">
+                    <img class="ant-img ant-wool" id="antWoolR" alt="" draggable="false">
+                    <div class="ant-hit ant-hit-rod" data-side="R" title="Arraste para mexer na antena"></div>
+                    <div class="ant-hit ant-hit-wool" data-side="R" title="Bombril"></div>
+                </div>
+                <img class="ant-img ant-dome" id="antDome" alt="" draggable="false">
+            </div>
+            <div class="nogy-hit" id="nogyHit" aria-hidden="true"></div>
+            <div class="tv-color" id="tvColor" hidden>
+                <div class="tv-color-msg">
+                    <b>Nova função desbloqueada!</b>
+                    <span>Selecione a cor da sua TV!</span>
+                </div>
+                <div class="tv-color-swatches" role="radiogroup" aria-label="Cor da TV">
+                    <button type="button" class="tv-swatch" data-color="branco" role="radio" aria-label="TV branca" title="Branca"></button>
+                    <button type="button" class="tv-swatch" data-color="cinza" role="radio" aria-label="TV cinza" title="Cinza"></button>
+                    <button type="button" class="tv-swatch" data-color="preto" role="radio" aria-label="TV preta" title="Preta"></button>
+                </div>
+            </div>
+            <div class="ant-wool-tip" id="antWoolTip" aria-hidden="true">
+                <span class="ant-wool-tip-x">
+                    <svg viewbox="0 0 24 24">
+                        <path d="M7 7l10 10M17 7 7 17"/>
+                    </svg>
+                </span>
+                Remover Bombril
+  
+            </div>
+            <div class="ant-tips" id="antTips">
+                <button type="button" class="ant-tip" id="antTipAdjust" hidden>
+                    <svg viewbox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 16 5 4.5M12 16l7-11.5"/>
+                        <circle cx="5" cy="4" r="1.2"/>
+                        <circle cx="19" cy="4" r="1.2"/>
+                        <path d="M7 20.5a5 4 0 0 1 10 0z"/>
+                    </svg>
+                    <span>Arrumar antena</span>
+                </button>
+                <button type="button" class="ant-tip" id="antTipWool" hidden>
+                    <svg viewbox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 9c0-2.5 2.2-4 5-4s5 1.5 5 4-2.2 4-5 4-5-1.5-5-4z"/>
+                        <path d="M5 15c2 1.6 4.4 2.4 7 2.4s5-.8 7-2.4"/>
+                        <path d="M9 7.5c1 .8 2 1 3 1M12 10.5c1 .4 2 .3 3-.3"/>
+                    </svg>
+                    <span>Colocar Bombril na antena</span>
+                </button>
+            </div>
+            <div class="btn btn-power" id="btnPower" aria-label="Liga/Desliga"></div>
+            <div class="btn btn-ch-down" id="btnChDown" aria-label="Canal -"></div>
+            <div class="btn btn-ch-up" id="btnChUp" aria-label="Canal +"></div>
+            <div class="btn btn-menu" id="btnMenu" aria-label="Menu"></div>
+            <div class="btn btn-vol-down" id="btnVolDown" aria-label="Volume -"></div>
+            <div class="btn btn-vol-up" id="btnVolUp" aria-label="Volume +"></div>
+            <div class="nostalgia-badge" aria-label="TVNOSTALGIA">TVNOSTALGIA</div>
+            <div class="antenna-handle left" id="antennaLeft" aria-label="Antena esquerda"></div>
+            <div class="antenna-handle right" id="antennaRight" aria-label="Antena direita"></div>
+            <button class="adjust-button" id="adjustButton" aria-label="Ajustar antenas">AJUSTAR</button>
+            <div class="power-hint" id="powerHint">
+                <div class="power-hint-text">Aperte o botão para LIGAR sua TV</div>
+                <div class="power-hint-arrow" aria-hidden="true">
+                    <svg viewbox="0 0 40 50" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 0 L20 36 M8 24 L20 38 L32 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="channel-hint" id="channelHint">
+                <div class="power-hint-arrow ch-down" aria-hidden="true">
+                    <svg viewbox="0 0 40 50" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 0 L20 36 M8 24 L20 38 L32 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="power-hint-arrow ch-up" aria-hidden="true">
+                    <svg viewbox="0 0 40 50" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 0 L20 36 M8 24 L20 38 L32 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="channel-hint-text">Use os botões para navegar pelos canais</div>
+            </div>
+        </div>
+        <div class="hint" id="hint">
+            <nav class="site-menu" aria-label="Menu principal">
+                <a href="#" class="site-menu-link" data-action="how">
+                    <svg class="sm-ico" viewbox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9"/>
+                        <path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.4c-.6.3-1 .8-1 1.5v.4"/>
+                        <path d="M12 17.2v.3"/>
+                    </svg>
+                    <span class="sm-full">Como funciona</span>
+                    <span class="sm-short" aria-hidden="true">Ajuda</span>
+                </a>
+                <span class="site-menu-sep" aria-hidden="true"></span>
+                <a href="#" class="site-menu-link" data-action="shortcuts">
+                    <svg class="sm-ico" viewbox="0 0 24 24" aria-hidden="true">
+                        <rect x="2.5" y="6" width="19" height="12" rx="2"/>
+                        <path d="M6.5 10h1M10.5 10h1M14.5 10h1M7 14h10"/>
+                    </svg>
+                    <span class="sm-full">Atalhos</span>
+                    <span class="sm-short" aria-hidden="true">Atalhos</span>
+                </a>
+                <span class="site-menu-sep" aria-hidden="true"></span>
+                <a href="#" class="site-menu-link" data-action="achievements">
+                    <svg class="sm-ico" viewbox="0 0 24 24" aria-hidden="true">
+                        <path d="M8 4h8v5a4 4 0 0 1-8 0z"/>
+                        <path d="M8 6H5v1a3 3 0 0 0 3 3M16 6h3v1a3 3 0 0 1-3 3"/>
+                        <path d="M12 13v3.5M8.5 20h7M10 16.5h4V20h-4z"/>
+                    </svg>
+                    <span class="sm-full">Conquistas</span>
+                    <span class="sm-short" aria-hidden="true">Conquistas</span>
+                </a>
+                <span class="site-menu-sep" aria-hidden="true"></span>
+                <a href="#" class="site-menu-link" id="remoteMenu"><svg class="sm-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span class="sm-full">Controle remoto</span><span class="sm-short">Controle</span></a>
+            </nav>
+        </div>
+        <div class="info-modal-backdrop" id="modalAchievements" role="dialog" aria-modal="true" aria-labelledby="modalAchievementsTitle" hidden>
+            <div class="info-modal info-modal-achievements">
+                <button class="info-modal-close" id="modalAchievementsClose" aria-label="Fechar">×</button>
+                <div class="info-modal-content" id="modalAchievementsTitle">
+                    <h2 class="tag-blue" style="margin-top:0">CONQUISTAS</h2>
+                    <p class="modal-intro">Explore, jogue e descubra todos os segredos da TVNOSTALGIA!</p>
+                    <div class="achievements-grid" id="achievementsGrid"></div>
+                </div>
+            </div>
+        </div>
+        <div class="info-modal-backdrop" id="modalContact" role="dialog" aria-modal="true" aria-labelledby="modalContactTitle" hidden>
+            <div class="info-modal info-modal-contact">
+                <button class="info-modal-close" id="modalContactClose" aria-label="Fechar">×</button>
+                <div class="info-modal-content">
+                    <div class="alo-head" id="aloHead">
+                        <h2 id="modalContactTitle" class="alo-title">
+                            <span class="alo-pager" aria-hidden="true">
+                                <svg viewbox="0 0 24 24">
+                                    <rect x="2.5" y="5.5" width="19" height="13" rx="3"/>
+                                    <rect x="5.5" y="8.5" width="9" height="4" rx="1"/>
+                                    <path d="M17.5 9h.01M17.5 12h.01M6 15.5h3M11 15.5h3"/>
+                                </svg>
+                            </span>
+                            Me bipa!
+                        </h2>
+                        <p class="modal-intro">Manda um bipe pra TVNOSTALGIA! Que tipo de mensagem você quer mandar?</p>
+                    </div>
+                    <div class="alo-menu" id="aloMenu">
+                        <button type="button" class="alo-mot" data-m="mensagem">
+                            <span class="alo-mot-ic">📟</span>
+                            <span>
+                                <b>Geral</b>
+                                <small>Mande sua crítica, sugestão ou elogio pra gente!</small>
+                            </span>
+                        </button>
+                        <button type="button" class="alo-mot" data-m="conteudo">
+                            <span class="alo-mot-ic">📺</span>
+                            <span>
+                                <b>Sugestão de conteúdo</b>
+                                <small>Quer ver algo aqui? Mande pra nós!</small>
+                            </span>
+                        </button>
+                        <button type="button" class="alo-mot" data-m="bug">
+                            <span class="alo-mot-ic">👾</span>
+                            <span>
+                                <b>Reportar bug</b>
+                                <small>Deu tilt? Manda que a gente conserta.</small>
+                            </span>
+                        </button>
+                    </div>
+                    <form id="aloForm" class="alo-form" autocomplete="on" novalidate hidden>
+                        <div class="alo-chosen" id="aloChosen"></div>
+                        <p class="alo-sub" id="aloSub"></p>
+                        <div class="alo-row">
+                            <div class="alo-field">
+                                <label class="beer-label" for="aloNome">
+                                    Nome <em>*</em>
+                                </label>
+                                <input class="beer-input" id="aloNome" name="name" maxlength="40" required>
+                            </div>
+                            <div class="alo-field">
+                                <label class="beer-label" for="aloEmail">
+                                    E-mail <small>opcional, pra eu te responder</small>
+                                </label>
+                                <input class="beer-input" id="aloEmail" name="email" type="email" maxlength="120" inputmode="email">
+                            </div>
+                        </div>
+                        <div class="alo-extra" data-for="conteudo" hidden>
+                            <label class="beer-label" for="aloLink">
+                                Link do vídeo no YouTube <em>*</em>
+                            </label>
+                            <input class="beer-input" id="aloLink" maxlength="200" inputmode="url" placeholder="https://www.youtube.com/watch?v=...">
+                            <label class="beer-label" for="aloPrograma">
+                                Nome do programa <em>*</em>
+                            </label>
+                            <input class="beer-input" id="aloPrograma" maxlength="80" placeholder="Ex.: Especial Jairzinho">
+                            <div class="alo-row alo-row3">
+                                <div class="alo-field">
+                                    <label class="beer-label" for="aloEmissora">
+                                        Emissora <em>*</em>
+                                    </label>
+                                    <select class="beer-input alo-sel" id="aloEmissora">
+                                        <option value="">Escolha…</option>
+                                        <option value="CULTURA">Cultura</option>
+                                        <option value="SBT">SBT</option>
+                                        <option value="GLOBO">Globo</option>
+                                        <option value="RECORD">Record</option>
+                                        <option value="MANCHETE">Manchete</option>
+                                        <option value="BAND">Band</option>
+                                        <option value="MTV">MTV</option>
+                                    </select>
+                                </div>
+                                <div class="alo-field">
+                                    <label class="beer-label" for="aloDia">
+                                        Em qual dia passava? <em>*</em>
+                                    </label>
+                                    <select class="beer-input alo-sel" id="aloDia">
+                                        <option value="">Escolha…</option>
+                                        <option value="TODOS">Todos os dias</option>
+                                        <option value="SEG A SEX">Segunda a sexta</option>
+                                        <option value="SEG A SAB">Segunda a sábado</option>
+                                        <option value="SAB OU DOM">Fim de semana</option>
+                                        <option value="SEG">Segunda</option>
+                                        <option value="TER">Terça</option>
+                                        <option value="QUA">Quarta</option>
+                                        <option value="QUI">Quinta</option>
+                                        <option value="SEX">Sexta</option>
+                                        <option value="SAB">Sábado</option>
+                                        <option value="DOM">Domingo</option>
+                                    </select>
+                                </div>
+                                <div class="alo-field">
+                                    <label class="beer-label" for="aloHorario">
+                                        Passava em qual horário? <em>*</em>
+                                    </label>
+                                    <select class="beer-input alo-sel" id="aloHorario">
+                                        <option value="">Escolha…</option>
+                                        <option value="MANHÃ">Manhã</option>
+                                        <option value="TARDE">Tarde</option>
+                                        <option value="NOITE">Noite</option>
+                                        <option value="MANHÃ OU TARDE">Manhã ou tarde</option>
+                                        <option value="TARDE OU NOITE">Tarde ou noite</option>
+                                        <option value="TODOS">Qualquer horário</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="alo-row">
+                                <div class="alo-field">
+                                    <span class="beer-label">
+                                        É infantil (Kids)? <em>*</em>
+                                    </span>
+                                    <div class="alo-opts">
+                                        <label class="alo-opt">
+                                            <input type="radio" name="kids" value="SIM">
+                                            <span>Sim</span>
+                                        </label>
+                                        <label class="alo-opt">
+                                            <input type="radio" name="kids" value="NÃO">
+                                            <span>Não</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="alo-field" id="aloMusField" hidden>
+                                    <span class="beer-label">
+                                        É videoclipe (Música)? <em>*</em>
+                                    </span>
+                                    <div class="alo-opts">
+                                        <label class="alo-opt">
+                                            <input type="radio" name="musica" value="SIM">
+                                            <span>Sim</span>
+                                        </label>
+                                        <label class="alo-opt">
+                                            <input type="radio" name="musica" value="NÃO">
+                                            <span>Não</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="alo-extra" data-for="bug" hidden>
+                            <span class="beer-label">
+                                Onde você encontrou o bug? <em>*</em>
+                            </span>
+                            <div class="alo-opts">
+                                <label class="alo-opt">
+                                    <input type="radio" name="onde" value="Computador">
+                                    <span>Computador</span>
+                                </label>
+                                <label class="alo-opt">
+                                    <input type="radio" name="onde" value="Celular">
+                                    <span>Celular</span>
+                                </label>
+                                <label class="alo-opt">
+                                    <input type="radio" name="onde" value="TV">
+                                    <span>TV</span>
+                                </label>
+                                <label class="alo-opt">
+                                    <input type="radio" name="onde" value="Outro">
+                                    <span>Outro</span>
+                                </label>
+                            </div>
+                            <div id="aloOndeBox" hidden style="margin-top:.7em">
+                                <label class="beer-label" for="aloOndeTxt" style="display:block;margin-bottom:.4em">
+                                    <span id="aloOndeLbl">Marca da TV</span>
+                                    <em id="aloOndeReq" hidden>*</em>
+                                </label>
+                                <input class="beer-input" type="text" id="aloOndeTxt" maxlength="60" autocomplete="off" style="display:block;width:100%;box-sizing:border-box">
+                            </div>
+                        </div>
+                        <div class="alo-msgbox" id="aloMsgBox">
+                            <label class="beer-label" for="aloMsg">
+                                <span id="aloMsgLabel">Mensagem</span>
+                                <em id="aloMsgReq">*</em>
+                                <small id="aloCount">0/1500</small>
+                            </label>
+                            <textarea class="beer-input" id="aloMsg" maxlength="1500" rows="4" required></textarea>
+                        </div>
+                        <input type="text" id="aloSite" tabindex="-1" autocomplete="off" aria-hidden="true" class="beer-hp">
+                        <div class="beer-actions alo-actions">
+                            <button type="button" class="beer-btn beer-btn-ghost" id="aloBack">‹ Voltar</button>
+                            <button type="submit" class="beer-btn beer-btn-main" id="aloSend">Enviar bipe 📟</button>
+                        </div>
+                        <span class="beer-copy-ok" id="aloMsgOk" aria-live="polite"></span>
+                    </form>
+                    <div class="alo-done" id="aloDone" hidden>
+                        <div class="alo-done-ico">📟</div>
+                        <h3>Bipe recebido!</h3>
+                        <p>Valeu pela mensagem, noventista! Eu leio todas. ♥</p>
+                        <button type="button" class="beer-btn beer-btn-main" id="aloAgain">OK</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="info-modal-backdrop" id="modalBeer" role="dialog" aria-modal="true" aria-labelledby="modalBeerTitle" hidden>
+            <div class="info-modal info-modal-beer">
+                <button class="info-modal-close" aria-label="Fechar">×</button>
+                <div class="info-modal-content">
+                    <div class="beer-step" data-step="pay">
+                        <div class="beer-cols">
+                            <div class="beer-intro">
+                                <h2 id="modalBeerTitle" class="tag-blue" style="margin-top:0">FALA, NOVENTISTA!</h2>
+                                <p>Se você curtiu a TVNOSTALGIA, que tal me pagar uma cerveja? hehe 🍺 Isso ajuda o projeto a seguir firme e forte!</p>
+                                <p>
+                                    Muito obrigado pelo seu apoio! <span class="beer-heart">♥</span>
+                                </p>
+                            </div>
+                            <div class="beer-pay">
+                                <div class="beer-pick-label" id="beerPickLabel">Escolha quantas cervejas você quer me pagar:</div>
+                                <div class="beer-picker" role="radiogroup" aria-labelledby="beerPickLabel">
+                                    <img class="beer-picker-ico" src="data:image/webp;base64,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" alt="" width="44" height="60">
+                                    <span class="beer-x">×</span>
+                                    <button type="button" class="beer-qty selected" data-qty="1" role="radio" aria-checked="true">1</button>
+                                    <button type="button" class="beer-qty" data-qty="3" role="radio" aria-checked="false">3</button>
+                                    <button type="button" class="beer-qty" data-qty="6" role="radio" aria-checked="false">6</button>
+                                    <button type="button" class="beer-qty" data-qty="10" role="radio" aria-checked="false">10</button>
+                                    <input type="number" class="beer-qty-input" id="beerQtyInput" min="1" max="99" step="1" inputmode="numeric" value="1" placeholder="outra quantidade" aria-label="Outra quantidade de cervejas" title="Digite quantas cervejas quiser">
+                                </div>
+                                <div class="beer-total">
+                                    Total: <b id="beerTotal">R$ 20,00</b>
+                                </div>
+                                <button type="button" class="beer-btn beer-btn-ghost beer-copy-top" id="beerCopyBtn">Copiar código Pix</button>
+                                <span class="beer-copy-ok" id="beerCopyOk" aria-live="polite"></span>
+                                <div class="beer-email" id="beerEmailBox" hidden>
+                                    <input type="email" id="beerEmail" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="120" placeholder="Seu e-mail" aria-label="Seu e-mail">
+                                    <small>É só pro Mercado Pago gerar o seu Pix. Não guardamos nem enviamos nada pra ele.</small>
+                                </div>
+                                <div class="beer-qr">
+                                    <canvas id="beerQr" width="300" height="300" aria-label="QR Code Pix"></canvas>
+                                    <button type="button" class="beer-gerar" id="beerGerar" hidden>Gerar meu Pix</button>
+                                </div>
+                                <div class="beer-howto">
+                                    <span class="beer-howto-desk">
+                                        📱 No app do seu banco: <b>Pix › Pagar com QR Code</b> e aponte pra cá.<br>
+                                        <small>A câmera comum do celular não lê QR de Pix.</small>
+                                    </span>
+                                    <span class="beer-howto-mob">
+                                        Pagando pelo celular? Toque em <b>Copiar código Pix</b> e cole no app do banco em <b>Pix › Copia e Cola</b>.
+                                    </span>
+                                </div>
+                                <div class="beer-status" id="beerStatus" aria-live="polite"></div>
+                                <button type="button" class="beer-btn beer-btn-main beer-done" id="beerDoneBtn" hidden>Pronto, já paguei! 🍻</button>
+                            </div>
+                            <div class="beer-wall-box">
+                                <h3 class="beer-wall-title">Quem já pagou uma cerveja</h3>
+                                <div class="beer-thanks" id="beerThanks" hidden>Recado publicado! Valeu pela cerveja! ♥</div>
+                                <div class="beer-wall" id="beerWall">
+                                    <div class="beer-wall-empty">Carregando recados...</div>
+                                </div>
+                                <button type="button" class="beer-more" id="beerMore" hidden>Ver mais</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="beer-step" data-step="msg" hidden>
+                        <div class="beer-thanks-head">
+                            <img class="beer-cheers" id="beerCheers" alt="Dois copos de cerveja brindando" width="140" height="140">
+                            <div>
+                                <h2 class="tag-blue" style="margin-top:0">HEY NOVENTISTA, VALEU PELA CERVEJA!</h2>
+                                <p>
+                                    Muito obrigado por apoiar a TVNOSTALGIA. <span class="beer-heart">♥</span>
+                                </p>
+                                <p>Aproveite e deixe um recado bem legal no nosso mural de apoiadores. Todo mundo que acessar a TVNOSTALGIA vai poder ver a sua mensagem :)</p>
+                            </div>
+                        </div>
+                        <form id="beerForm" class="beer-form" autocomplete="off">
+                            <label class="beer-label" for="beerName">Seu nome ou @</label>
+                            <input class="beer-input" id="beerName" maxlength="30" required placeholder="Ex.: Fulano ou @fulano">
+                            <input type="text" id="beerSite" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" class="beer-hp">
+                            <span class="beer-label">Escolha seu avatar</span>
+                            <div class="beer-avatars" id="beerAvatars" role="radiogroup" aria-label="Avatar"></div>
+                            <label class="beer-label" for="beerMsg">
+                                Recado <small id="beerMsgCount">0/200</small>
+                            </label>
+                            <textarea class="beer-input" id="beerMsg" maxlength="200" rows="3" placeholder="Fala algo legal..."></textarea>
+                            <div class="beer-actions">
+                                <button type="button" class="beer-btn beer-btn-ghost" id="beerSkip">Agora não</button>
+                                <button type="submit" class="beer-btn beer-btn-main" id="beerSend">Publicar recado</button>
+                            </div>
+                            <span class="beer-copy-ok" id="beerSendMsg" aria-live="polite"></span>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="ach-toast" id="achToast" role="button" tabindex="0" aria-label="Conquista obtida — clique para ver">
+            <img class="ach-toast-icon" id="achToastIcon" alt=""/>
+            <div class="ach-toast-text">
+                <span class="ach-toast-title">CONQUISTA OBTIDA!</span>
+                <span class="ach-toast-name" id="achToastName"></span>
+            </div>
+        </div>
+        <div class="info-modal-backdrop" id="modalShortcuts" role="dialog" aria-modal="true" aria-labelledby="modalShortcutsTitle" hidden>
+            <div class="info-modal info-modal-small">
+                <button class="info-modal-close" id="modalShortcutsClose" aria-label="Fechar">×</button>
+                <div class="info-modal-content" id="modalShortcutsTitle">
+                    <h2 class="tag-blue" style="margin-top:0">ATALHOS DO TECLADO</h2>
+                    <p class="modal-intro">Use as teclas do seu teclado para ativar os atalhos ou, se preferir, clique diretamente nas funções abaixo:</p>
+                    <ul class="shortcuts-list">
+                        <li data-action="power">
+                            <b class="kbd kbd-wide">ENTER</b>
+                            <span>Liga/desliga a TV</span>
+                        </li>
+                        <li data-action="fullscreen">
+                            <b class="kbd">T</b>
+                            <span>Tela Cheia</span>
+                        </li>
+                        <li data-action="filter">
+                            <b class="kbd">F</b>
+                            <span>Filtro Retrô</span>
+                        </li>
+                        <li data-action="clock">
+                            <b class="kbd">R</b>
+                            <span>Relógio</span>
+                        </li>
+                        <li data-action="info">
+                            <b class="kbd">I</b>
+                            <span>Info</span>
+                        </li>
+                        <li data-action="menu">
+                            <b class="kbd">M</b>
+                            <span>Menu</span>
+                        </li>
+                        <li data-action="mute">
+                            <b class="kbd">Q</b>
+                            <span>Mute</span>
+                        </li>
+                        <li data-action="timer">
+                            <b class="kbd">S</b>
+                            <span>Sleep Timer</span>
+                        </li>
+                        <li data-action="mode-padrao">
+                            <b class="kbd">C</b>
+                            <span>Clássico (modo)</span>
+                        </li>
+                        <li data-action="mode-aovivo">
+                            <b class="kbd">A</b>
+                            <span>Ao Vivo (modo)</span>
+                        </li>
+                        <li data-action="mode-kids">
+                            <b class="kbd">K</b>
+                            <span>Kids (modo)</span>
+                        </li>
+                        <li data-action="mode-musica">
+                            <b class="kbd">Z</b>
+                            <span>Música (modo)</span>
+                        </li>
+                        <li data-action="pong">
+                            <b class="kbd">P</b>
+                            <span>Game Ping</span>
+                        </li>
+                        <li data-action="snake">
+                            <b class="kbd">J</b>
+                            <span>Jogo da Cobrinha</span>
+                        </li>
+                        <li data-action="enduro" id="shortcutEnduroItem" class="locked">
+                            <b class="kbd">
+                                <span class="kbd-letter">X</span>
+                                <span class="kbd-lock" aria-label="bloqueado">🔒</span>
+                            </b>
+                            <span>Caranga</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="info-modal-backdrop" id="modalAoVivoHint" role="dialog" aria-modal="true" aria-labelledby="modalAoVivoHintTitle" hidden>
+            <div class="info-modal info-modal-compact">
+                <button class="info-modal-close" id="modalAoVivoHintClose" aria-label="Fechar">×</button>
+                <div class="info-modal-content">
+                    <h2 id="modalAoVivoHintTitle" class="tag-blue" style="margin-top:0; margin-bottom:0.6em">MODO AO VIVO</h2>
+                    <p style="font-size:18px; line-height:1.5; margin:0 0 0.8em">
+                        Você está no modo <b>AO VIVO</b>. Neste modo, os programas correm em "tempo real", mesmo após você passar por todos os canais.
+                    </p>
+                    <p style="font-size:18px; line-height:1.5; margin:0">
+                        Se quiser conferir novos programas, altere para o modo <b>CLÁSSICO</b> ou então recarregue a página e depois altere de novo para o modo Ao Vivo.
+                    </p>
+                    <div style="text-align:center; margin-top:1.4em">
+                        <button id="modalAoVivoHintOk" class="info-modal-action-btn">Entendi</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="info-modal-backdrop" id="modalFimProg" role="dialog" aria-modal="true" aria-labelledby="modalFimProgTitle" hidden>
+            <div class="info-modal info-modal-contact">
+                <button class="info-modal-close" id="modalFimProgClose" aria-label="Fechar">×</button>
+                <div class="info-modal-content">
+                    <div class="alo-head">
+                        <h2 id="modalFimProgTitle" class="alo-title">
+                            <span class="alo-pager" aria-hidden="true">
+                                <svg viewbox="0 0 24 24">
+                                    <path d="M12 3a9 9 0 1 0 9 9"/>
+                                    <path d="M12 7v5l3 2"/>
+                                    <path d="M17 3h4v4M21 3l-5 5"/>
+                                </svg>
+                            </span>
+                            Fim da programação
+                        </h2>
+                        <p class="modal-intro">A programação encerrou no modo AO VIVO. Para continuar assistindo, mude para outro modo:</p>
+                        <p class="fim-tv">CLÁSSICO | KIDS | MÚSICA · aperte OK para escolher</p>
+                    </div>
+                    <div class="alo-menu" id="fimMenu">
+                        <button type="button" class="alo-mot" data-modo="PADRAO">
+                            <span class="alo-mot-ic">📺</span>
+                            <span>
+                                <b>Clássico</b>
+                                <small>Maior variedade de programas</small>
+                            </span>
+                        </button>
+                        <button type="button" class="alo-mot" data-modo="KIDS">
+                            <span class="alo-mot-ic">🪀</span>
+                            <span>
+                                <b>Kids</b>
+                                <small>Só desenhos e programas infantis</small>
+                            </span>
+                        </button>
+                        <button type="button" class="alo-mot" data-modo="MUSICA">
+                            <span class="alo-mot-ic">🎵</span>
+                            <span>
+                                <b>Música</b>
+                                <small>Clipes clássicos dos anos 70, 80 e 90</small>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="apoio-card" id="apoioCard" role="dialog" aria-labelledby="apoioCardT" hidden>
+            <button type="button" class="apoio-x" id="apoioX" aria-label="Fechar">×</button>
+            <b id="apoioCardT">Curtindo a TVNOSTALGIA?</b>
+            <span>Que tal apoiar o projeto?</span>
+            <button type="button" class="apoio-ok" id="apoioOk">Quero apoiar!</button>
+        </div>
+        <div class="info-modal-backdrop" id="modalCredits" role="dialog" aria-modal="true" aria-labelledby="modalCreditsTitle" hidden>
+            <div class="info-modal info-modal-credits">
+                <button class="info-modal-close" id="modalCreditsClose" aria-label="Fechar">×</button>
+                <div class="info-modal-content" id="modalCreditsTitle">
+                    <p>Oi, noventista! Espero que esteja curtindo a TVNOSTALGIA!</p>
+                    <p>
+                        Esse projeto foi inspirado no <a href="https://web.archive.org/web/20261128204602/https://90s.myretrotvs.com/" target="_blank" rel="noopener noreferrer">My90sTV</a>, do Joey Cato. A partir do que vi, passei a criar uma versão totalmente nacional, focada na programação de sete emissoras de TV brasileiras.
+                    </p>
+                    <p>A TVNOSTALGIA utiliza vídeos postados por centenas de canais no YouTube, que por puro amor pela TV BR, postam milhares de vídeos de programas, comerciais e tudo que rolou na televisão nas décadas passadas. Sem eles, esse projeto não seria possível.</p>
+                    <p>Então, apoie os canais que se dedicam a manter viva a história e a cultura popular brasileira.</p>
+                    <p>Abaixo estão todos os canais que aparecem na TVNOSTALGIA. Se preferir, use a busca. Conheça os canais completos e inscrevam-se neles! :)</p>
+                    <div class="cred-busca">
+                        <input type="search" id="credBusca" placeholder="Buscar canal…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Buscar canal">
+                        <span class="cred-n" id="credN"></span>
+                    </div>
+                    <div class="cred-lista" id="credLista" aria-live="polite">Carregando canais…</div>
+                </div>
+            </div>
+        </div>
+        <div class="info-modal-backdrop" id="modalHow" role="dialog" aria-modal="true" aria-labelledby="modalHowTitle" hidden>
+            <div class="info-modal">
+                <button class="info-modal-close" id="modalHowClose" aria-label="Fechar">×</button>
+                <div class="info-modal-content" id="modalHowTitle">
+                    
+                    <p>
+                        Aqui você pode navegar pelos <b>botões da TV</b> (<b>Canal - e +</b>) e também pelas <b>teclas do seu teclado</b> (<kbd class="hk">▲</kbd>
+                        <kbd class="hk">▼</kbd>). Para ajustar o <b>volume</b>, use os botões da TV ou as teclas <kbd class="hk">◀</kbd>
+                        <kbd class="hk">▶</kbd>.
+                    </p>
+                    <p>
+                        Todos os vídeos exibidos aqui estão hospedados no Youtube, em dezenas de canais diferentes. Este é um projeto <b>sem fins lucrativos</b> e meu único objetivo aqui é reviver os bons tempos da TV aberta no Brasil.
+                    </p>
+                    <h2 class="tag-blue">MODOS</h2>
+                    <p>
+                        <b class="tag-yellow">CLÁSSICO:</b> ao ligar sua TV, ela automaticamente funcionará no modo CLÁSSICO. Neste modo, você poderá navegar entre <b>7 canais diferentes</b>: Cultura, SBT, Globo, Record, Manchete, Band e MTV. A programação é sorteada de modo <b>totalmente aleatório</b> e você pode <b>voltar ao canal anterior</b> antes que o ciclo destes 7 canais termine. Ao terminar o ciclo de canais (ou seja, depois que passar pela MTV, que é o último dos canais), a programação é "zerada" e novos programas serão sorteados para que você possa curtir e relembrar novos programas a vontade.
+                    </p>
+                    <p>
+                        <b class="tag-yellow">AO VIVO:</b> este modo é o que melhor simula a sensação de assistir uma TV "ao vivo", como se você estivesse nos anos 80 e 90. Agora, a programação surgirá de acordo com o <b>dia da semana e horário</b> que você assiste. Por exemplo, se você ligar a TV em um domingo a tarde, apenas programas deste dia e hora serão exibidos nos canais. Se você estiver numa terça-feira de manhã, a programação será totalmente diferente. Neste modo, mesmo ao final do ciclo, não serão sorteados novos canais. Eles apenas mudarão quando o programa terminar. Para conferir outros programas no modo ao vivo, atualize a página do navegador.
+                    </p>
+                    <p>
+                        <b class="tag-yellow">KIDS:</b> apenas <b>desenhos animados e programas infantis</b>, selecionados a dedo por mim. Fique tranquilo e deixe as crianças assistindo os melhores conteúdos dos anos 80 e 90. Neste modo, ao mudar de canal, não serão consideradas as emissoras em si, mas sim todo e qualquer conteúdo escolhido como Kids, de todas as emissoras.
+                    </p>
+                    <p>
+                        <b class="tag-yellow">MÚSICA:</b> só <b>videoclipes clássicos</b> dos anos 70, 80 e 90, um atrás do outro. Ao mudar de canal, você pula para outro clipe, e o nome da música aparece na tela sempre que um novo clipe começa.
+                    </p>
+                    <h2 class="tag-blue">MENU</h2>
+                    <p>
+                        Aperte o botão <b>MENU</b>
+                        <span class="how-pc">
+                            da TV (ou a tecla <kbd class="hk">M</kbd> do teclado)
+                        </span>
+                        <span class="how-ctl">do controle</span> para abrir o menu. É por lá que você chega em tudo:
+                    </p>
+                    <ul class="how-list">
+                        <li>
+                            <b>Modos</b>
+                            <span>troca entre Clássico, Ao Vivo, Kids e Música</span>
+                        </li>
+                        <li class="how-jogos">
+                            <b>Jogos</b>
+                            <span>Ping, Cobrinha e um jogo secreto pra desbloquear</span>
+                        </li>
+                        <li>
+                            <b>Funções</b>
+                            <span>Tela cheia, Relógio, Sleep timer e Info do canal</span>
+                        </li>
+                        <li>
+                            <b>Imagem</b>
+                            <span>Filtro retrô, Contraste, Brilho, Cor e Nitidez</span>
+                        </li>
+                        <li>
+                            <b>Config</b>
+                            <span>Formato da tela, Conquistas e mais</span>
+                        </li>
+                    </ul>
+                    <h2 class="tag-blue">FUNÇÕES</h2>
+                    <ul class="how-list how-keys">
+                        <li>
+                            <b>
+                                <kbd class="hk">T</kbd> Tela cheia
+                            </b>
+                            <span>a programação ocupa a tela inteira, sem a moldura da TV</span>
+                        </li>
+                        <li>
+                            <b>
+                                <kbd class="hk">F</kbd> Filtro retrô
+                            </b>
+                            <span>liga e desliga o efeito de TV de tubo na imagem</span>
+                        </li>
+                        <li>
+                            <b>
+                                <kbd class="hk">R</kbd> Relógio
+                            </b>
+                            <span>mostra a hora no canto da tela</span>
+                        </li>
+                        <li>
+                            <b>
+                                <kbd class="hk">S</kbd> Sleep timer
+                            </b>
+                            <span>a TV desliga sozinha depois do tempo que você escolher</span>
+                        </li>
+                        <li>
+                            <b>
+                                <kbd class="hk">I</kbd> Info
+                            </b>
+                            <span>mostra o canal e o nome do programa que está passando</span>
+                        </li>
+                        <li>
+                            <b>
+                                <kbd class="hk">Q</kbd> Mute
+                            </b>
+                            <span>tira e devolve o som</span>
+                        </li>
+                    </ul>
+                    <p class="how-nota">
+                        A lista completa está em <a href="#" class="how-go" data-go="shortcuts">Atalhos</a>.
+                    </p>
+                    <h2 class="tag-blue">BOM SABER</h2>
+                    <ul class="how-list">
+                        <li>
+                            <b>A TV lembra de você</b>
+                            <span>
+                                ao voltar em até 7 dias, ela liga na mesma emissora em que você parou, no modo CLÁSSICO. Para voltar também no mesmo modo, ligue <b>Salvar modo</b> em Menu › Config
+                            </span>
+                        </li>
+                        <li>
+                            <b>Conquistas</b>
+                            <span>use a TV e vá desbloqueando; algumas liberam surpresas</span>
+                        </li>
+                        <li>
+                            <b>No celular</b>
+                            <span>em tela cheia, deslize para cima ou para baixo para mudar de canal</span>
+                        </li>
+                        <li>
+                            <b>Bordas pretas?</b>
+                            <span>mude o Formato da tela em Menu › Config</span>
+                        </li>
+                    </ul>
+                    
+                    
+                </div>
+            </div>
+        </div>
+        <button class="fs-ch-btn fs-ch-down" id="fsChDown" type="button" aria-label="Canal anterior">CH-</button>
+        <button class="fs-ch-btn fs-ch-up" id="fsChUp" type="button" aria-label="Próximo canal">CH+</button>
+        <div class="orientation-hint" id="orientationHint" aria-hidden="true">
+            <div class="orientation-hint-box">
+                <div class="orientation-hint-icon">
+                    <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="7" y="2" width="10" height="20" rx="2" ry="2"/>
+                        <line x1="11" y1="18" x2="13" y2="18"/>
+                    </svg>
+                </div>
+                <div class="orientation-hint-text">Gire o celular</div>
+                <div class="orientation-hint-sub">para horizontal</div>
+            </div>
+        </div>
+        <button class="fs-exit-btn" id="fsExitBtn" type="button" aria-label="Sair da tela cheia" title="Sair da tela cheia">×</button>
+        <div class="game-side-btns" id="gameSideBtns">
+            <button type="button" class="game-side-btn" id="gameBtnPause" aria-label="Pausar o jogo">
+                <span class="gsb-ico">❚❚</span>
+                <span class="gsb-txt">PAUSE</span>
+            </button>
+            <button type="button" class="game-side-btn" id="gameBtnExit" aria-label="Sair do jogo">
+                <span class="gsb-ico">✕</span>
+                <span class="gsb-txt">SAIR</span>
+            </button>
+        </div>
+        <div class="game-joypad" id="gameJoypad" aria-hidden="true">
+            <button class="game-joypad-btn jp-up" data-jp-key="ArrowUp" aria-label="Cima">▲</button>
+            <button class="game-joypad-btn jp-left" data-jp-key="ArrowLeft" aria-label="Esquerda">◀</button>
+            <button class="game-joypad-btn jp-right" data-jp-key="ArrowRight" aria-label="Direita">▶</button>
+            <button class="game-joypad-btn jp-down" data-jp-key="ArrowDown" aria-label="Baixo">▼</button>
+        </div>
+        <div class="fs-logo" id="fsLogo" aria-hidden="true">
+            <div class="fs-logo-text">TVNOSTALGIA</div>
+            <div class="fs-logo-bars">
+                <span style="--bar-color:#ffffff;--bar-delay:0.05s;--white-delay:0s"></span>
+                <span style="--bar-color:#ffd840;--bar-delay:0.15s;--white-delay:0.4s"></span>
+                <span style="--bar-color:#ffd840;--bar-delay:0.25s;--white-delay:0.8s"></span>
+                <span style="--bar-color:#30ff30;--bar-delay:0.35s;--white-delay:1.2s"></span>
+                <span style="--bar-color:#30ff30;--bar-delay:0.45s;--white-delay:1.6s"></span>
+                <span style="--bar-color:#30c0ff;--bar-delay:0.55s;--white-delay:2.0s"></span>
+                <span style="--bar-color:#30c0ff;--bar-delay:0.65s;--white-delay:2.4s"></span>
+                <span style="--bar-color:#ff3030;--bar-delay:0.75s;--white-delay:2.8s"></span>
+            </div>
+            <div class="fs-logo-modo" id="fsLogoModo">CLÁSSICO</div>
+        </div>
+        <div class="mobile-tutorial-backdrop" id="mobileTutorial" role="dialog" aria-modal="true" aria-labelledby="mobileTutorialTitle" hidden>
+            <div class="mobile-tutorial">
+                <h2 id="mobileTutorialTitle">Bem-vindo!</h2>
+                <ul class="mobile-tutorial-list">
+                    <li>
+                        <span class="mobile-tutorial-icon">
+                            <svg class="tut-arrow-up" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 19V5"/>
+                                <path d="m5 12 7-7 7 7"/>
+                            </svg>
+                        </span>
+                        <span>
+                            Deslize para cima:<br>
+                            <b>próximo canal</b>
+                        </span>
+                    </li>
+                    <li>
+                        <span class="mobile-tutorial-icon">
+                            <svg class="tut-arrow-down" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 5v14"/>
+                                <path d="m19 12-7 7-7-7"/>
+                            </svg>
+                        </span>
+                        <span>
+                            Deslize para baixo:<br>
+                            <b>canal anterior</b>
+                        </span>
+                    </li>
+                </ul>
+                <button class="mobile-tutorial-button" id="mobileTutorialClose" type="button">Entendi</button>
+            </div>
+        </div>
+        <div class="unlock-modal" id="ytConfirmModal" role="dialog" aria-modal="true" aria-labelledby="ytConfirmTitle">
+            <div class="unlock-box" style="border-color: #ff5050; box-shadow: 0 0 32px rgba(255,80,80,0.45);">
+                <button class="unlock-close" id="ytConfirmClose" type="button" aria-label="Fechar">×</button>
+                <h2 id="ytConfirmTitle" style="color: #ff5050; text-shadow: 0 0 8px rgba(255,80,80,0.85);">Sair da TVNOSTALGIA?</h2>
+                <p>
+                    Deseja desligar a TV e ver no <b>YouTube</b>?
+                </p>
+                <div style="display:flex; gap:10px; justify-content:center;">
+                    <button class="unlock-button" id="ytConfirmYes" type="button">Sim</button>
+                    <button class="unlock-button" id="ytConfirmNo" type="button" style="background:#444; color:#fff; box-shadow:0 0 8px rgba(255,255,255,0.2);">Não</button>
+                </div>
+            </div>
+        </div>
+        <div class="unlock-modal" id="unlockModal" role="dialog" aria-modal="true" aria-labelledby="unlockTitle">
+            <div class="unlock-box">
+                <button class="unlock-close" id="unlockClose" type="button" aria-label="Fechar">×</button>
+                <h2 id="unlockTitle">Parabéns!</h2>
+                <p id="unlockText">
+                    Você desbloqueou um <b>NOVO JOGO</b>! Sempre que quiser jogar o Caranga, aperte a tecla <span class="unlock-key">X</span>.
+                </p>
+                <button class="unlock-button" id="unlockPlay" type="button">Jogar agora</button>
+            </div>
+        </div>
+        <!-- qrcode-generator 1.4.4 — (c) 2009 Kazuhiko Arase — MIT License — https://github.com/kazuhikoarase/qrcode-generator -->
+        <script src="script.js" data-bloco="5"></script>
+        <script src="script.js" data-bloco="6"></script>
+        <script type="module" src="https://web.archive.org/web/20261128204602jm_/https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;9f8f97ea940740d09b3cdf3545965c41&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+    
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js"></script>
+<script src="tv-controle.js"></script>
+</body>
+    <script src="script.js" data-bloco="7"></script>
+    <script src="https://web.archive.org/web/20261128204602js_/https://img1.wsimg.com/traffic-assets/js/tccl.min.js"></script>
+</html>
