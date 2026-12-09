@@ -10122,8 +10122,7 @@ if (document.currentScript.dataset.bloco === "6") {
                 } catch (e) {}
             }
             function apoioDevido() {
-                const o = apoioLer();
-                return (o.s || 0) >= APOIO_SEG && !o.t;
+            return false;
             }
             window.tv90ApoioVisto = function() {
                 apoioGravar({
@@ -10135,53 +10134,6 @@ if (document.currentScript.dataset.bloco === "6") {
                     c.hidden = true;
             }
             ;
-            (function apoioConvite() {
-                const card = document.getElementById('apoioCard');
-                const naTV = () => (typeof CAST_BRAIN !== 'undefined' && CAST_BRAIN) || document.body.classList.contains('sala-mode') || document.body.classList.contains('tv90-app') || document.documentElement.classList.contains('embed-modal');
-                function mostrar() {
-                    if (!card || !card.hidden || naTV())
-                        return;
-                    if (document.body.classList.contains('game-active') || (typeof plantaoBlockControls !== 'undefined' && plantaoBlockControls))
-                        return;
-                    if (document.querySelector('.info-modal-backdrop.show'))
-                        return;
-                    card.hidden = false;
-                }
-                if (card) {
-                    document.getElementById('apoioX').addEventListener('click', () => window.tv90ApoioVisto());
-                    document.getElementById('apoioOk').addEventListener('click', () => {
-                        window.tv90ApoioVisto();
-                        const l = document.querySelector('.site-menu [data-action="beer"]');
-                        if (l)
-                            l.click();
-                        else
-                            openInfoModal('modalBeer');
-                    }
-                    );
-                }
-                let ult = Date.now();
-                setInterval( () => {
-                    const agora = Date.now()
-                      , d = Math.min(60, Math.max(0, (agora - ult) / 1000));
-                    ult = agora;
-                    if (typeof powered === 'undefined' || !powered)
-                        return;
-                    if (document.body.classList.contains('game-active'))
-                        return;
-                    const o = apoioLer();
-                    if (o.t)
-                        return;
-                    if ((o.s || 0) < APOIO_SEG) {
-                        o.s = (o.s || 0) + d;
-                        apoioGravar(o);
-                    }
-                    if (o.s >= APOIO_SEG)
-                        mostrar();
-                }
-                , 20000);
-            }
-            )();
-
             (function duploCliqueTelaCheia() {
                 const tela = document.getElementById('screen');
                 if (!tela)
