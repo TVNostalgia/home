@@ -8783,7 +8783,7 @@ body:not(.fs-mode) .channel-hint .power-hint-arrow.ch-up { left: 70.6%; }
 body.fs-mode .nostalgia-badge { display:none; }
 @media (min-width: 700px) and (min-height: 501px) {
  body:not(.fs-mode):not(.smart-tv):not(.sala-mode) .tv { width:min(96vw, calc(var(--tv-max-h, 88dvh) * 1.12 * 1107 / 1421)); height:min(calc(var(--tv-max-h, 88dvh) * 1.12),calc(96vw * 1421 / 1107)); max-height:calc(var(--tv-max-h, 88dvh) * 1.12); margin-top:-9dvh; flex-shrink:0; }
-
+}
 /* Correção de box-sizing e ecrã de carregamento responsivo */
 * {
     box-sizing: border-box;
@@ -8822,7 +8822,7 @@ body.fs-mode .nostalgia-badge { display:none; }
 .loading-text {
     font-size: clamp(20px, 6vw, 26px);
 }
-}
+
 /* Controle remoto local */
 #remotePair[hidden],#remoteDialog[hidden]{display:none!important}#remotePair{position:fixed;width:128px;z-index:90;text-align:center;color:#d7e3e5;font:16px/1.15 VT323,monospace}#remoteQR{background:white;padding:4px;border-radius:5px;cursor:pointer}#remoteQR svg{display:block;width:120px;height:120px}#remotePair p{margin:7px 0}#remotePair button,#remoteDialog button{background:#263b43;color:white;border:1px solid #68848b;border-radius:5px;padding:7px;cursor:pointer;font:inherit}#remoteStatus{font-size:13px}#remoteDialog{position:fixed;inset:0;background:#000b;z-index:9999;display:grid;place-items:center;padding:20px;font:18px/1.3 VT323,monospace}#remoteDialog section{background:#14242c;border:1px solid #68848b;border-radius:12px;padding:20px;width:min(480px,95vw);max-height:90vh;overflow:auto}#remoteDialog textarea{display:block;width:100%;height:80px;margin:10px 0;padding:8px;user-select:text;font:12px monospace}#remoteDialog p{margin:10px 0}body.is-loading #remotePair,body.fs-mode #remotePair{display:none}@media(max-width:600px){#remotePair{display:none}}
 
